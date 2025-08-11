@@ -1,6 +1,6 @@
 "use client";
 import { Menu, Typography, Divider, Space, Button, message } from "antd";
-import {UserOutlined, TeamOutlined, BookOutlined, HomeOutlined} from "@ant-design/icons";
+import {UserOutlined, TeamOutlined, BookOutlined, HomeOutlined, EditOutlined, DeleteOutlined} from "@ant-design/icons";
 import Link from "next/link";
 
 const { Title, Paragraph } = Typography;
@@ -38,8 +38,9 @@ export default function Home() {
           </Space>
           <div className="button">
             <Space>
-              <Button onClick={handleEdit} type="primary">Edit Profile</Button>
-              <Button onClick={handleDelete} type="danger">Delete Profile</Button>
+              <Divider />
+              <Button type="primary" icon={<EditOutlined />} onClick={handleEdit}>Edit</Button>
+              <Button type="danger" icon={<DeleteOutlined />} onClick={handleDelete}>Delete</Button>
             </Space>
           </div>
         </Space>

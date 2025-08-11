@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const { Title, Paragraph } = Typography;
 
-function Home() {
+function Profile() {
     return (
         <div className="mainCon">
             <Menu theme="dark" mode="horizontal" defaultSelectedKeys={["2"]}>
@@ -25,4 +25,4 @@ function Home() {
     );
 }
 
-export default Home
+export default Profile;
